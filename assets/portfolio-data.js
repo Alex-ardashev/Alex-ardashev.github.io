@@ -20,6 +20,34 @@ const portfolioData = {
   ],
   "projectGroups": [
     {
+      "id": "personal-projects",
+      "title": "Personal projects",
+      "projects": [
+        {
+          "title": "RecordPact",
+          "description": "A research company that builds digital twins of companies to simulate how they make decisions and respond to market changes.",
+          "url": "https://recordpact.com/",
+          "status": "Active",
+          "image": "assets/projects/recordpact-sketch.jpg",
+          "imageAlt": "Ink sketch of research files, instrument readings, and a signed data license."
+        },
+        {
+          "title": "Cardio ML",
+          "description": "A personal research project for classifying single-lead ECG heartbeats. Compares machine learning models and provides a local interface to review predictions and signal quality. Research use only.",
+          "status": "Research",
+          "image": "assets/projects/cardio-ml-sketch.jpg",
+          "imageAlt": "Pencil sketch of ECG traces and a laptop used for heartbeat classification research."
+        },
+        {
+          "title": "Brif",
+          "description": "A B2B platform with summaries of conferences worldwide.",
+          "status": "Inactive",
+          "image": "assets/projects/brif-sketch.jpg",
+          "imageAlt": "Ink sketch of conference notes, a microphone and a globe."
+        }
+      ]
+    },
+    {
       "id": "client-projects",
       "title": "Client projects",
       "projects": [
@@ -51,42 +79,6 @@ const portfolioData = {
           "status": "Private",
           "image": "assets/projects/impact-link-sketch.jpg",
           "imageAlt": "Ink sketch of students connected by paths through UAE archways and stairs."
-        }
-      ]
-    },
-    {
-      "id": "personal-projects",
-      "title": "Personal projects",
-      "projects": [
-        {
-          "title": "RecordPact",
-          "description": "A data brokerage that helps universities and companies license datasets for AI research. Services include removing personal details and standardizing records.",
-          "url": "https://recordpact.com/",
-          "status": "Active",
-          "image": "assets/projects/recordpact-sketch.jpg",
-          "imageAlt": "Ink sketch of research files, instrument readings, and a signed data license."
-        },
-        {
-          "title": "Cardio ML",
-          "description": "A personal research project for classifying single-lead ECG heartbeats. Compares machine learning models and provides a local interface to review predictions and signal quality. Research use only.",
-          "status": "Research",
-          "image": "assets/projects/cardio-ml-sketch.jpg",
-          "imageAlt": "Pencil sketch of ECG traces and a laptop used for heartbeat classification research."
-        },
-        {
-          "title": "Pickitbox",
-          "description": "Applied research and analytics for crypto teams. Uses simulation to test liquidity risks, compare reward designs, and identify reward abuse.",
-          "url": "https://www.pickitbox.com/",
-          "status": "In progress",
-          "image": "assets/projects/pickitbox-sketch.jpg",
-          "imageAlt": "Technical sketch of reservoirs, flow gates and analytical curves."
-        },
-        {
-          "title": "Brif",
-          "description": "A B2B platform with summaries of conferences worldwide.",
-          "status": "Inactive",
-          "image": "assets/projects/brif-sketch.jpg",
-          "imageAlt": "Ink sketch of conference notes, a microphone and a globe."
         }
       ]
     }
