@@ -21,25 +21,3 @@ theme.onclick = () => {
     // The theme will only apply to this page.
   }
 };
-
-const menu = document.querySelector(".menu");
-const nav = document.querySelector("nav");
-function showMenu(open) {
-  menu.setAttribute("aria-expanded", open);
-  nav.classList.toggle("open", open);
-}
-menu.hidden = false;
-menu.onclick = () => showMenu(!nav.classList.contains("open"));
-document.addEventListener("keydown", event => {
-  if (event.key === "Escape" && nav.classList.contains("open")) {
-    showMenu(false);
-    menu.focus();
-  }
-});
-for (const type of ["click", "focusin"]) {
-  document.addEventListener(type, event => {
-    if (!menu.contains(event.target) && (type === "click" || !nav.contains(event.target))) {
-      showMenu(false);
-    }
-  });
-}
