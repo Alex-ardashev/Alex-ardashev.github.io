@@ -27,13 +27,13 @@
     <section id="about">
       <div>
         <h2>About me</h2>
-        <p>I’ve worked in data science in Berlin and Dubai since 2019. My research interests are simulations and machine learning for ECG analysis.</p>
+        <p>I’ve worked in data science in Berlin and Dubai since 2019. My research interests are simulations and machine learning applications for businesses with physical operations.</p>
         <p>I’ve contributed to <a href="https://github.com/tkem/cachetools">cachetools</a> and <a href="https://github.com/plotly/plotly.py">Plotly</a>.</p>
       </div>
       <div>
         <h2>Experience</h2>
         <ul>
-          <li>Data science · Dubai <span>2019–present</span></li>
+          <li>Data science · Dubai/Berlin <span>2019–present</span></li>
           <li>Strategy consulting · Dubai <span>2018–2019</span></li>
           <li>Data analytics · Moscow <span>2017–2018</span></li>
         </ul>
@@ -42,23 +42,90 @@
     </section>
     <section id="projects">
       <h2>Projects</h2>
-      <div class="categories">
-        <a href="research.html">
+      <details id="cardio-ml">
+        <summary>
           <img src="assets/projects/ecg.webp" width="960" height="512" alt="">
-          <h3>AI/ML research</h3>
-          <p>Cardio ML, business forecasting, Axiom</p>
-        </a>
-        <a href="personal.html">
+          <span><strong>Cardio ML</strong>Heartbeat classification from single-lead ECGs</span>
+        </summary>
+        <div>
+          <h3>Can a model distinguish normal beats from premature beats in a single ECG lead?</h3>
+          <p>I compared two models on the Icentia11k dataset. Both used the shape of each beat and the time between beats. I used separate groups of patients for training, validation, and testing.</p>
+          <table>
+            <caption>Heartbeat classification on the development split</caption>
+            <thead><tr><th scope="col">Model</th><th scope="col">Macro F1</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Gradient boosting</th><td>0.922</td></tr>
+              <tr><th scope="row">Random forest</th><td>0.749</td></tr>
+            </tbody>
+          </table>
+          <p>I tested classification at known beat locations in recordings from six patients. These results guided development. The model still needs independent validation. For research use only.</p>
+        </div>
+      </details>
+      <details id="recordpact">
+        <summary>
           <img src="assets/projects/twins.webp" width="960" height="512" alt="">
-          <h3>Personal projects</h3>
-          <p>RecordPact, Brif</p>
-        </a>
-        <a href="clients.html">
+          <span><strong>RecordPact</strong>Digital twins for business decisions</span>
+        </summary>
+        <div>
+          <h3>What might customers do if a company changes its prices?</h3>
+          <p>RecordPact uses digital twins to simulate how companies make decisions. Each model uses public information and evidence that the user supplies.</p>
+          <p>For example, a team can compare two options. It can keep a discount or end it. The simulation estimates how customers might react and what that means for profit. The team can then compare the forecast with actual results.</p>
+          <a class="action" href="https://recordpact.com/">Visit RecordPact</a>
+        </div>
+      </details>
+      <details id="brif">
+        <summary>
+          <img src="assets/projects/brif-sketch.jpg" width="1536" height="1024" alt="" loading="lazy">
+          <span><strong>Brif</strong>Conference summaries · Archived</span>
+        </summary>
+        <div>
+          <h3>How can a team follow conferences it cannot attend?</h3>
+          <p>I built Brif to give business teams short summaries of conferences around the world. Readers could review the main ideas from an event and decide which topics to explore further.</p>
+        </div>
+      </details>
+      <details id="compass">
+        <summary>
           <img src="assets/projects/route.webp" width="960" height="512" alt="">
-          <h3>Client projects</h3>
-          <p>Compass, Swim AI, FitCommit, Impact Link</p>
-        </a>
-      </div>
+          <span><strong>Compass</strong>Delivery cost estimates for solar panels · Private</span>
+        </summary>
+        <div>
+          <h3>What will it cost to deliver solar panels to a site?</h3>
+          <p>I built machine learning models to estimate delivery costs for Compass. The estimates help planners account for transport costs before a shipment leaves the warehouse.</p>
+          <p>My public example shows how to train an XGBoost model and serve predictions through a Databricks endpoint.</p>
+          <a class="action" href="https://github.com/Alex-ardashev/Logistics-costs-prediction">View the public example</a>
+        </div>
+      </details>
+      <details id="swim-ai">
+        <summary>
+          <img src="assets/projects/swim-ai-sketch.jpg" width="1536" height="1024" alt="" loading="lazy">
+          <span><strong>Swim AI</strong>Training logs and coaching for swimmers · Private</span>
+        </summary>
+        <div>
+          <h3>How can a coach connect feedback to training history?</h3>
+          <p>Swim AI brings training logs, technique feedback, and speed data into one platform. Swimmers can review their sessions. Coaches can use the same records to track progress across the club.</p>
+        </div>
+      </details>
+      <details id="fitcommit">
+        <summary>
+          <img src="assets/projects/fitcommit-sketch.jpg" width="1536" height="1024" alt="" loading="lazy">
+          <span><strong>FitCommit</strong>AI workout checks and fitness goals</span>
+        </summary>
+        <div>
+          <h3>How can people track the workouts they commit to?</h3>
+          <p>FitCommit lets people set fitness goals and submit workouts for an AI check. A points system and leaderboards show progress. Missed commitments cost points.</p>
+          <a class="action" href="fitcommit/index.html">Open FitCommit support</a>
+        </div>
+      </details>
+      <details id="impact-link">
+        <summary>
+          <img src="assets/projects/impact-link-sketch.jpg" width="1536" height="1024" alt="" loading="lazy">
+          <span><strong>Impact Link</strong>Opportunities for students in the UAE · Private</span>
+        </summary>
+        <div>
+          <h3>Where can students find practical experience in the UAE?</h3>
+          <p>Impact Link brings opportunities for students and young people in the UAE together in one place. Students can explore ways to gain experience and contribute to their community.</p>
+        </div>
+      </details>
     </section>
   </main>
   <footer>
