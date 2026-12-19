@@ -103,6 +103,9 @@ summary {
   color: var(--muted);
   font-size: 14px;
 }
+.private summary { grid-template-columns: 90px 1fr auto auto; }
+.private summary img { box-shadow: -5px 0 var(--paper), -8px 0 var(--accent); }
+.privacy { color: var(--muted); font: 12px var(--mono); }
 summary::-webkit-details-marker { display: none; }
 summary img { width: 100%; height: auto; aspect-ratio: 1.8; object-fit: cover; border-radius: 4px; }
 summary strong { display: block; color: var(--ink); font-size: 17px; font-weight: 550; }
@@ -138,6 +141,7 @@ tr > :last-child { text-align: right; font-variant-numeric: tabular-nums; }
 }
 @media (max-width: 680px) {
   summary { grid-template-columns: 64px 1fr auto; gap: 12px; }
+  .private summary { grid-template-columns: 64px 1fr auto auto; }
   details > div { margin-left: 0; }
   .profile { gap: 14px; }
   .profile img { width: min(18vw, 85px); }
