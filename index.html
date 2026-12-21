@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aleksei Ardashev — Data Scientist &amp; AI/ML Research</title>
-  <meta name="description" content="Aleksei Ardashev, data scientist. Explore AI and machine learning research, personal projects, and client work in simulation, message moderation, and logistics.">
+  <meta name="description" content="Aleksei Ardashev, data scientist. Explore AI and machine learning research, personal projects, and client work in simulation and logistics.">
   <meta name="theme-color" content="#faf9f5">
   <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="assets/css/portfolio.css">
@@ -42,22 +42,6 @@
     </section>
     <section id="projects">
       <h2>Projects</h2>
-      <details id="message-moderation">
-        <summary>
-          <img src="assets/projects/message-moderation.svg" width="180" height="100" alt="">
-          <span><strong>Message Moderation</strong>Model training, review sampling and drift monitoring</span>
-        </summary>
-        <div>
-          <h3>How often would a model reject a harmless message?</h3>
-          <p>I trained two classifiers on 180,000 public comments. I used MLflow to compare them and simulated three decisions for each message. The model could accept it, send it for review or reject it.</p>
-          <p>I sampled 5,345 decisions from 24,000 comments. Human ratings marked 52 of the 439 sampled rejections as non-toxic. After retraining, the model still missed the 90% precision target for rejection. I recommend human review before blocking a message.</p>
-          <div class="social">
-            <a class="action" href="https://github.com/Alex-ardashev/message-moderation-ml/blob/main/01-training.ipynb">Training notebook</a>
-            <a class="action" href="https://github.com/Alex-ardashev/message-moderation-ml/blob/main/02-monitoring.ipynb">Monitoring dashboards</a>
-            <a class="action" href="https://github.com/Alex-ardashev/message-moderation-ml">GitHub repository</a>
-          </div>
-        </div>
-      </details>
       <details id="skyfall-arena">
         <summary>
           <img src="assets/projects/skyfall-arena.jpg" width="900" height="500" alt="">
@@ -109,40 +93,6 @@
           <p>I built machine learning models to estimate delivery costs for Compass. The estimates help planners account for transport costs before a shipment leaves the warehouse.</p>
           <p>My public example shows how to train an XGBoost model and serve predictions through a Databricks endpoint.</p>
           <a class="action" href="https://github.com/Alex-ardashev/Logistics-costs-prediction">View the public example</a>
-        </div>
-      </details>
-      <details id="swim-ai" class="private">
-        <summary>
-          <img src="assets/projects/swim-ai-sketch.jpg" width="1536" height="1024" alt="" loading="lazy">
-          <span><strong>Swim AI</strong>Training logs and coaching for swimmers</span>
-          <span class="privacy">Private</span>
-        </summary>
-        <div>
-          <h3>How can a coach connect feedback to training history?</h3>
-          <p>Swim AI brings training logs, technique feedback, and speed data into one platform. Swimmers can review their sessions. Coaches can use the same records to track progress across the club.</p>
-        </div>
-      </details>
-      <details id="fitcommit" class="private">
-        <summary>
-          <img src="assets/projects/fitcommit-sketch.jpg" width="1536" height="1024" alt="" loading="lazy">
-          <span><strong>FitCommit</strong>iOS app for fitness goals and AI workout checks</span>
-          <span class="privacy">Private</span>
-        </summary>
-        <div>
-          <h3>How can people track the workouts they commit to?</h3>
-          <p>FitCommit lets people set fitness goals and submit workouts for an AI check. A points system and leaderboards show progress. Missed commitments cost points.</p>
-          <a class="action" href="fitcommit/index.html">Open FitCommit support</a>
-        </div>
-      </details>
-      <details id="impact-link" class="private">
-        <summary>
-          <img src="assets/projects/impact-link-sketch.jpg" width="1536" height="1024" alt="" loading="lazy">
-          <span><strong>Impact Link</strong>Opportunities for students in the UAE</span>
-          <span class="privacy">Private</span>
-        </summary>
-        <div>
-          <h3>Where can students find practical experience in the UAE?</h3>
-          <p>Impact Link brings opportunities for students and young people in the UAE together in one place. Students can explore ways to gain experience and contribute to their community.</p>
         </div>
       </details>
     </section>
