@@ -104,7 +104,6 @@ summary {
   font-size: 14px;
 }
 .private summary { grid-template-columns: 90px 1fr auto auto; }
-.private summary img { box-shadow: -5px 0 var(--paper), -8px 0 var(--accent); }
 .privacy { color: var(--muted); font: 12px var(--mono); }
 summary::-webkit-details-marker { display: none; }
 summary img { width: 100%; height: auto; aspect-ratio: 1.8; object-fit: cover; border-radius: 4px; }
